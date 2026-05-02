@@ -1,0 +1,34 @@
+[
+{
+    "id": 1,
+    "name": "SAM",
+    "email": "sam@gmail.com",
+    "age": 22,
+    "city": "New_Delhi"
+  },
+  {
+    "id": 1775635739937,
+    "name": "Arun",
+    "email": "arun@gmail.com"
+  },
+  {
+    "id": 1775639277971,
+    "name": "Hari",
+    "email": "test@gmail.com"
+  },
+  {
+    "id": 1775642031414,
+    "name": "Mohan",
+    "email": "test@gmail.com"
+  },
+  {
+    "id": 1775642143096,
+    "name": "Nadan",
+    "email": "test@api_w.com"
+  },
+  {
+    "id": 1775706733215,
+    "name": "Sem",
+    "email": "sectionz@gmail.com"
+  }
+]
